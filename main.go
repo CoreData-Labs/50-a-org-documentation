@@ -792,17 +792,11 @@ func main() { // Runs the main program workflow.
 		log.Fatalf("CSV workflow failed: %v\n", csvWorkflowError) // Exits the program and logs the CSV workflow error.
 	} // Ends the CSV workflow error check.
 
-	delayBetweenLoops := 30 * time.Minute // Sets the wait time between passes to 30 minutes.
+	pdfWorkflowError := downloadOfficerPDFDocuments() // Starts the PDF scraping and download workflow for this pass.
+	if pdfWorkflowError != nil {                      // Checks whether the PDF workflow encountered an error.
+		log.Printf("[ERROR] PDF scraping and download workflow failed this pass. Error details: %v", pdfWorkflowError) // Logs the error without exiting the program.
+	} else { // Runs if the workflow completed without error.
+		log.Println("[INFO] PDF scraping and download workflow completed successfully.") // Logs that this pass finished cleanly.
 
-	for { // Loops forever, running one pass per iteration.
-		pdfWorkflowError := downloadOfficerPDFDocuments() // Starts the PDF scraping and download workflow for this pass.
-		if pdfWorkflowError != nil {                      // Checks whether the PDF workflow encountered an error.
-			log.Printf("[ERROR] PDF scraping and download workflow failed this pass. Error details: %v", pdfWorkflowError) // Logs the error without exiting the program.
-		} else { // Runs if the workflow completed without error.
-			log.Println("[INFO] PDF scraping and download workflow completed successfully.") // Logs that this pass finished cleanly.
-		} // Ends the success/failure branch.
-
-		log.Printf("[LOOP] Waiting %v before next pass...", delayBetweenLoops) // Logs how long the program will wait before looping again.
-		time.Sleep(delayBetweenLoops)                                          // Pauses execution for the configured delay before starting the next pass.
 	} // Ends the infinite loop.
 } // Ends the program entry point.
