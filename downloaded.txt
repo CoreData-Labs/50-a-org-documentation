@@ -12038,3 +12038,6 @@ https://s3.documentcloud.org/documents/25521242/200703358_redactedclosingreport_
 https://s3.documentcloud.org/documents/4922702/Nicholas-v-City-of-New-York-et-al.pdf > PDFs/934224/nicholas_v_city_of_new_york_et_al.pdf
 https://s3.documentcloud.org/documents/4919990/Mangra-v-City-of-New-York-et-al.pdf > PDFs/934409/mangra_v_city_of_new_york_et_al.pdf
 https://s3.documentcloud.org/documents/21020389/antoine-6d1a2c11879fce018416322a3a5f38d1d4ef085c.pdf > PDFs/934409/antoine_6d1a2c11879fce018416322a3a5f38d1d4ef085c.pdf
+https://s3.documentcloud.org/documents/4419319/nypd-cases-101.pdf > PDFs/938723/nypd_cases_101.pdf
+https://s3.documentcloud.org/documents/21010244/daf-kuilan-956748.pdf > PDFs/956748/daf_kuilan_956748.pdf
+https://s3.documentcloud.org/documents/4928302/Williams-v-NYPD-Inspector-David-et-al.pdf > PDFs/954778/williams_v_nypd_inspector_david_et_al.pdf
