@@ -9470,3 +9470,4 @@ https://s3.documentcloud.org/documents/21028060/reyes-1af65540900a88f39a287c1cc0
 https://s3.documentcloud.org/documents/21058734/reyes-953309-01-06-20.pdf > PDFs/953309/reyes_953309_01_06_20.pdf
 https://s3.documentcloud.org/documents/23591650/2017_bradshaw_15cv02166.pdf > PDFs/952337/2017_bradshaw_15cv02166.pdf
 https://s3.documentcloud.org/documents/28943471/201407457-redactedclosingreport-redacted.pdf > PDFs/955082/201407457_redactedclosingreport_redacted.pdf
+https://s3.documentcloud.org/documents/4419238/nypd-cases-515.pdf > PDFs/940021/nypd_cases_515.pdf
